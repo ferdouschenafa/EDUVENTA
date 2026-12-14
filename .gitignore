@@ -1,0 +1,37 @@
+
+# Configuration locale et informations sensibles
+/config/database.php
+/config/ai.php
+
+# Fichiers personnels envoyés par les utilisateurs
+/uploads/assignments/*
+!/uploads/assignments/.gitkeep
+
+/uploads/certificates/*
+!/uploads/certificates/.gitkeep
+
+/uploads/courses/*
+!/uploads/courses/.gitkeep
+
+/uploads/lessons/*
+!/uploads/lessons/.gitkeep
+
+/uploads/profiles/*
+!/uploads/profiles/.gitkeep
+
+# Fichiers de configuration locaux
+/.vscode/
+/htdocs - Shortcut.lnk
+
+# Dépendances installées localement
+/vendor/*
+!/vendor/.gitkeep
+
+# Exports de bases de données
+*.sql
+
+# Fichiers temporaires
+*.log
+*.tmp
+.DS_Store
+Thumbs.db

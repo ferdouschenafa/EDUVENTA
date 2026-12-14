@@ -1,0 +1,22 @@
+Options -Indexes
+DirectoryIndex index.php
+
+# Pages d’erreur personnalisées
+ErrorDocument 403 /eduventa/errors/403.php
+ErrorDocument 404 /eduventa/errors/404.php
+ErrorDocument 500 /eduventa/errors/500.php
+
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    # Les dossiers internes ne sont pas des points d'entrée publics.
+    RewriteRule ^(config|includes|vendor)/ - [F,L,NC]
+</IfModule>
+
+<FilesMatch "^(\.env|composer\.(json|lock)|README\.md)$">
+    Require all denied
+</FilesMatch>
+
+# Empêche l'exécution de scripts PHP dans les dossiers de téléversement.
+<IfModule mod_rewrite.c>
+    RewriteRule ^uploads/.*\.(php[0-9]?|phtml|phar)$ - [F,L,NC]
+</IfModule>
