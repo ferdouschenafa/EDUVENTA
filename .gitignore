@@ -29,7 +29,7 @@
 
 # Exports de bases de données
 *.sql
-
+!database/schema.sql
 # Fichiers temporaires
 *.log
 *.tmp
